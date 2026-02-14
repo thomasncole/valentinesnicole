@@ -1,0 +1,7 @@
+
+
+.font {
+    display: flex;         /* Moves the text to the right of the image */
+    align-items: center;   /* Centers the text vertically next to the image */
+    gap: 20px;             /* Adds a gap between the image and the text */
+}
